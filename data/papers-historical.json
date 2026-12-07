@@ -71466,6 +71466,28 @@
     "topics_matched": []
   },
   {
+    "id": "W1999201372",
+    "title": "Calibration and Use of n-Hole Velocity Probes",
+    "date": "2014-12-16",
+    "year": 2014,
+    "authors": [
+      "Samantha Shaw-Ward",
+      "Alex Titchmarsh",
+      "David M. Birch"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j053130",
+    "abstract": "A generalized calibration process is presented for multihole, pressure-based velocity probes that is independent of the number of holes and probe geometry, allowing the use of probes with large numbers of holes. The calibration algorithm is demonstrated at low speeds with a conventional seven-hole pressure probe and a novel 19-hole pressure probe. Because the calibration algorithm is independent of probe configuration, it is very tolerant of data corruption and imperfections in the probe-tip geometry. The advantages of using probes with large numbers of holes is demonstrated in a conventional wing wake survey. The 19-hole probe offers a higher angular sensitivity than a conventional seven-hole probe and can accurately measure velocity components even when an analytical calibration scheme is used. The probe can also provide local estimates of the diagonal components of the crossflow velocity gradient tensor in highly vortical flows.",
+    "keywords": [
+      "angular sensitivity",
+      "vortex flow"
+    ],
+    "topics_matched": [
+      "非定常流动"
+    ]
+  },
+  {
     "id": "W2146389180",
     "title": "Time-Resolved High-Dynamic-Range Particle Image Velocimetry Using Local Uncertainty Estimation",
     "date": "2014-12-18",
@@ -72533,6 +72555,36 @@
     ]
   },
   {
+    "id": "W1572739929",
+    "title": "Self-Noise Effects on Aerodynamics of Cambered Airfoils at Low Reynolds Number",
+    "date": "2015-06-10",
+    "year": 2015,
+    "authors": [
+      "Tomoaki Ikeda",
+      "Takashi Atobe",
+      "Daisuke Fujimoto",
+      "Ayumu Inasawa",
+      "Masahito Asai"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j053664",
+    "abstract": "Aerodynamics of cambered airfoils are investigated numerically, using a NACA four-digit series of 6% thickness at low Reynolds number and moderate Mach number , by focusing on the relation of aeroacoustic effects and hydrodynamic flow unsteadiness. Two-dimensional numerical simulations show that the onset of an acoustic feedback loop leads to an abrupt increase in lift force. Associated with the feedback process, the evolution of two-dimensional vortices in the suction-side boundary layer shifts a separation bubble toward the leading edge, which causes a relatively steep pressure recovery near the trailing edge. Through a parametric study on airfoil shape, the aerodynamically favorable feature of aft camber is further enhanced with the presence of an acoustic feedback loop. In addition, the aft camber airfoil successfully forms a laminar separation bubble in three-dimensional calculations at the present Reynolds number, developing transitional behavior on the suction side, supposedly prompted by the airfoil tones. Although the boundary layer shows three-dimensional complexity, still the formation of an acoustic feedback loop is strongly suggested, via the comparison of spanwise correlations.",
+    "keywords": [
+      "cambered airfoils",
+      "self-noise",
+      "low Reynolds number aerodynamics",
+      "suction side boundary layer",
+      "laminar separation bubble",
+      "lift enhancement",
+      "pressure recovery",
+      "boundary layer transition",
+      "spanwise correlation",
+      "airfoil geometry"
+    ],
+    "topics_matched": []
+  },
+  {
     "id": "W2130942319",
     "title": "Bleed-Induced Distortion in Axial Compressors",
     "date": "2015-06-11",
@@ -72715,6 +72767,33 @@
     ],
     "topics_matched": [
       "跨音速/激波"
+    ]
+  },
+  {
+    "id": "W1586230248",
+    "title": "Reduced-Order Models for Computational-Fluid-Dynamics-Based Nonlinear Aeroelastic Problems",
+    "date": "2015-07-22",
+    "year": 2015,
+    "authors": [
+      "Andrea Mannarino",
+      "Earl H. Dowell"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j053775",
+    "abstract": "In this work, a nonlinear state-space-based identification method is proposed to describe compactly unsteady aerodynamic responses. Such a reduced-order model is trained on a series of signals that implicitly represent the relationship between the structural motion and the aerodynamic loads. The determination of the model parameters is obtained through a two-level training procedure where, in the first stage, the matrices associated to the linear part of the model are computed by a robust subspace projection technique, whereas the remaining nonlinear terms are determined by an output error-minimization procedure in the second stage. The present approach is tested on two different problems, proving the convergence toward the reference results obtained by a computational fluid dynamics solver in linear and nonlinear, aerodynamic, and aeroelastic applications, whereas the aerodynamic reduced-order models are coupled with the related structural mechanical systems, demonstrating the ability of capturing the main nonlinear features of the response. The robustness of the reduced-order model is then tested considering a series of inputs with varying amplitudes and frequencies outside the range of interest and computing aeroelastic responses with nonnull pretwist angles.",
+    "keywords": [
+      "model reduction",
+      "nonlinear aeroelasticity",
+      "unsteady aerodynamics",
+      "state-space model identification",
+      "output error minimization",
+      "computational fluid dynamics",
+      "model robustness"
+    ],
+    "topics_matched": [
+      "非定常流动",
+      "气弹/振动"
     ]
   },
   {
@@ -73742,6 +73821,35 @@
     ],
     "topics_matched": [
       "压缩机稳定性",
+      "非定常流动"
+    ]
+  },
+  {
+    "id": "W2111717635",
+    "title": "Experimental Study of Boundary-Layer Ingestion into a Diverterless S-Duct Intake",
+    "date": "2015-09-08",
+    "year": 2015,
+    "authors": [
+      "Martin Rein",
+      "Stefan W. Koch"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j053902",
+    "abstract": "AN INGESTION of fluid of reduced velocity like that of wake flows and boundary layers can increase the efficiency of engines [1,2]. This is exploited with torpedoes, where the propulsion system is usually placed in the wake of the body. Recent studies [3–6] have shown that benefits resulting from an ingestion of boundary layers are also possible in the case of blended-wing bodies, with the distortion of the flow and reduced stagnation pressures at the engine face being the main problem. The topic of this Note is a parametric study of the combined effect on flowconditions at the engine face of boundary-layer ingestion into intakes and an S-duct diffuser. Previous studies used boundary layers formed on the walls of a wind tunnel [7]. In this study, a boundary layer of well-defined thickness is formed on a flat plate within the wind tunnel. The intake is placed at a certain distance from the leading edge of the plate. By changing the length of the plate, the boundary-layer thickness can be varied independently of other flow properties. Intake performance is assessed based on circumferential distortions and losses in total pressure at the aerodynamic interface plane (AIP). Experiments were performed in the cryogenic blowdown tunnel–Göttingen (DNW-KRG) of the German–Dutch Wind Tunnels. Impulse facilities like the DNW-KRG are well suited for intake tests. For example, air intake studies have been successfully performed in a light piston tunnel for which the test time is on the order of 1 s, similar to that of the DNW-KRG [8]. The blowdown tunnel DNW-KRG allows the variation of the Reynolds and Mach numbers, as well as boundary-layer thickness and mass flux through the intake independent of each other.",
+    "keywords": [
+      "boundary layer ingestion",
+      "intake performance",
+      "flow distortion",
+      "total pressure loss",
+      "aerodynamic interface plane",
+      "boundary layer thickness",
+      "flat plate boundary layer",
+      "blended wing body"
+    ],
+    "topics_matched": [
+      "进气畸变",
+      "离心压气机",
       "非定常流动"
     ]
   },
@@ -76226,6 +76334,37 @@
     ]
   },
   {
+    "id": "W2344499869",
+    "title": "Aerodynamic Interference on Finned Slender Body",
+    "date": "2016-04-28",
+    "year": 2016,
+    "authors": [
+      "Ross A. Chaplin",
+      "David G. MacManus",
+      "Friedrich Leopold",
+      "Bastien Martinez",
+      "Thibaut Gauthier",
+      "Trevor J. Birch"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j054704",
+    "abstract": "Aerodynamic interference can occur between high-speed slender bodies when in close proximity. A complex flowfield develops where shock and expansion waves from a generator body impinge upon the adjacent receiver body and modify its aerodynamic characteristics in comparison to the isolated case. The aim of this research is to quantify and understand the multibody interference effects that arise between a finned slender body and a second disturbance generator body. A parametric wind tunnel study was performed in which the effects of the receiver incidence and axial stagger were considered. Computational fluid dynamic simulations showed good agreement with the measurements, and these were used in the interpretation of the experimental results. The overall interference loads for a given multibody configuration were found to be a complex function of the pressure footprints from the compression and expansion waves emanating from the generator body as well as the flow pitch induced by the generator shockwave. These induced interference loads change sign as the shock impingement location moves aft over the receiver and in some cases cause the receiver body to become statically unstable. Overall, the observed interference effects can modify the subsequent body trajectories and may increase the likelihood of a collision.",
+    "keywords": [
+      "aerodynamic interference",
+      "high-speed flight",
+      "shock wave impingement",
+      "rarefaction waves",
+      "static instability",
+      "collision risk",
+      "hypersonic vehicles"
+    ],
+    "topics_matched": [
+      "压缩机稳定性",
+      "跨音速/激波"
+    ]
+  },
+  {
     "id": "W2347205112",
     "title": "Experimental Characterization of Tip Leakage Flow Trajectories in a Multistage Compressor",
     "date": "2016-05-07",
@@ -76328,6 +76467,34 @@
       "Mathematics",
       "Integral equation",
       "Mathematical analysis"
+    ],
+    "topics_matched": []
+  },
+  {
+    "id": "W2321665270",
+    "title": "Response of a Store with Tunable Natural Frequencies in Compressible Cavity Flow",
+    "date": "2016-05-21",
+    "year": 2016,
+    "authors": [
+      "Justin L. Wagner",
+      "Katya M. Casper",
+      "Steven J. Beresh",
+      "Patrick S. Hunter",
+      "Russell W. Spillers",
+      "John F. Henfling"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j054688",
+    "abstract": "Fluid–structure interactions that occur during aircraft internal store carriage were experimentally explored at Mach 0.58–1.47 using a generic, aerodynamic store installed in a rectangular cavity having a length-to-depth ratio of seven. The store vibrated in response to the cavity flow at its natural structural frequencies, and it exhibited a directionally dependent response to cavity resonance frequencies. Cavity tones excited the store in the streamwise and wall-normal directions consistently, whereas the spanwise response to cavity tones was much more limited. Increased surface area associated with tail fins raised vibration levels. The store had interchangeable components to vary its natural frequencies by about 10–300 Hz. By tuning natural frequencies, mode-matched cases were explored where a prominent cavity tone frequency matched a structural natural frequency of the store. Mode matching in the streamwise and wall-normal directions produced substantial increases in peak store vibrations, though the response of the store remained linear with dynamic pressure. Near mode-matched frequencies, changes in cavity tone frequencies of only 1% altered store peak vibrations by as much as a factor of two. Mode matching in the spanwise direction did little to increase vibrations.",
+    "keywords": [
+      "fluid-structure interaction",
+      "cavity tones",
+      "natural frequency tuning",
+      "mode matching",
+      "caudal fin",
+      "Mach number effects",
+      "rectangular cavity"
     ],
     "topics_matched": []
   },
@@ -77991,6 +78158,35 @@
     ]
   },
   {
+    "id": "W2514828717",
+    "title": "Formation of Three-Dimensional Structures in the Hemisphere-Cylinder",
+    "date": "2016-08-30",
+    "year": 2016,
+    "authors": [
+      "Soledad Le Clainche",
+      "Daniel Rodríguez",
+      "Vassilios Theofilis",
+      "Julio Soria"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j055011",
+    "abstract": "This paper presents an investigation of the origin and evolution of the complex flow pattern on a hemisphere-cylinder at separated flow conditions. Three-dimensional numerical simulations have been performed for a range of Reynolds numbers and angles of attack. A critical point theory has been used to analyze the flowfields. This has yielded, for the first time for this geometry, a bifurcation diagram that classifies the different flow topology regimes as a function of the Reynolds number and angle of attack. A complete characterization of the origin and evolution of the complex structural patterns of this geometry is documented. For the higher Reynolds number and angle of attack, a structurally stable topology is found that is associated with the pattern of the horn vortices, usually found on this geometry in a range from low to high Reynolds numbers and from incompressible to compressible regimes. Surface critical points and surface and volume streamlines describe the main flow structures and their strong dependence with the flow conditions.",
+    "keywords": [
+      "hemisphere-cylinder",
+      "flow separation",
+      "three-dimensional flow structure",
+      "critical point theory",
+      "bifurcation diagrams",
+      "flow topology",
+      "angle of attack",
+      "Reynolds number effects",
+      "streamlines",
+      "compressible flow"
+    ],
+    "topics_matched": []
+  },
+  {
     "id": "W4242737740",
     "title": "An Energy-Based Fouling Model for Gas Turbines: EBFOG",
     "date": "2016-08-31",
@@ -78784,6 +78980,35 @@
     ]
   },
   {
+    "id": "W2530938761",
+    "title": "Experimental and Numerical Investigation into the Propagation of Entropy Waves",
+    "date": "2016-10-14",
+    "year": 2016,
+    "authors": [
+      "Andrea Giusti",
+      "Nicholas A. Worth",
+      "Epaminondas Mastorakos",
+      "Ann P. Dowling"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j055199",
+    "abstract": "Entropy waves are an important source of indirect combustion noise and potentially contribute to the generation of thermoacoustic instabilities in gas-turbine combustors. Entropy fluctuations generated by unsteady combustion are known to disperse and diffuse as they convect toward the combustor exit. In this work, the propagation of entropy waves is investigated by means of experiments in a newly developed entropy rig and numerical simulations based on the large-eddy simulation approach. Both experimental and numerical results demonstrate that the amplitude of entropy fluctuations decays as a function of wave parameters and propagation distance, and it scales well with a local Helmholtz number . A new theoretical model for the computation of the entropy transfer function suitable for inclusion in low-order models for combustion instabilities is proposed. Assessment against numerical and experimental results shows the capability of the model to give a proper representation of the decay of entropy waves in terms of both magnitude and phase of the entropy transfer function. Furthermore, by comparison with the large-eddy simulation results, it is shown that, at low Helmholtz numbers, the contribution of the differential convection to the decay of entropy waves is dominant; whereas for high values of the Helmholtz number, the turbulent mixing and diffusion also become important.",
+    "keywords": [
+      "entropy waves",
+      "entropy fluctuations",
+      "indirect combustion noise",
+      "thermoacoustic instability",
+      "gas turbine combustor",
+      "Helmholtz number",
+      "large eddy simulation"
+    ],
+    "topics_matched": [
+      "压缩机稳定性",
+      "非定常流动"
+    ]
+  },
+  {
     "id": "W4254557623",
     "title": "Effect of Ice and Blade Interaction Models on Compressor Stability",
     "date": "2016-10-18",
@@ -79511,6 +79736,37 @@
     ]
   },
   {
+    "id": "W2401845280",
+    "title": "Scattering to Higher Harmonics for Quarter-Wave and Helmholtz Resonators",
+    "date": "2016-12-08",
+    "year": 2016,
+    "authors": [
+      "Kilian Förner",
+      "Jonathan Tournadre",
+      "Paula Martínez-Lera",
+      "Wolfgang Polifke"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j055295",
+    "abstract": "The nonlinear response of acoustic resonators is investigated over a broad range of frequencies and amplitudes. Helmholtz resonators with a symmetric neck and an asymmetric neck, respectively, as well as quarter-wave resonators are considered. Describing functions for impedance and the reflection coefficient of a Helmholtz resonator at various sound pressure levels are determined from compressible flow simulation and validated against experimental data. The particular focus of the present study is the nonlinear scattering to higher harmonics. For the Helmholtz resonator with a symmetric neck, a distinct pattern in the amplitudes of the higher harmonics is observed, where the odd harmonics dominate the response, whereas the even harmonics are almost negligible. Such an “odd-harmonics-only” pattern, which was observed previously in an experiment at the orifices, is explained by a quasi-steady analysis based on the Bernoulli equation, assuming a symmetric flow pattern at the neck. For the Helmholtz resonator with an asymmetric neck, it is observed in computational fluid dynamics simulations that even harmonics contribute noticeably to the resonator response, such that the odd-harmonics-only pattern is less pronounced. For the markedly asymmetric geometry of the quarter-wave resonator, the second harmonic is dominant and the odd-harmonics-only pattern vanishes completely. The quasi-steady analysis is extended successfully to also describe nonlinear scattering to higher harmonics for asymmetric configurations and flow patterns. Overall, the scattering to higher harmonics remains on a moderate level, even at very high excitation levels for the Helmholtz resonator configurations. For the quarter-wave resonator, the scattering is more pronounced and contributes perceptibly to the response at high excitation amplitudes.",
+    "keywords": [
+      "Helmholtz resonator",
+      "quarter-wavelength resonator",
+      "nonlinear acoustic scattering",
+      "higher harmonics",
+      "acoustic impedance",
+      "reflection coefficient",
+      "describing function method",
+      "quasi-steady analysis",
+      "Bernoulli equation",
+      "compressible flow",
+      "high sound pressure levels",
+      "acoustic resonators"
+    ],
+    "topics_matched": []
+  },
+  {
     "id": "W2564970509",
     "title": "Accounting for Acoustic Damping in a Helmholtz Solver",
     "date": "2016-12-17",
@@ -79720,6 +79976,36 @@
       "稳定性建模",
       "叶片气动设计",
       "离心压气机"
+    ]
+  },
+  {
+    "id": "W2325280942",
+    "title": "Delayed Detached–Eddy Simulation of Shock Buffet on Half Wing–Body Configuration",
+    "date": "2016-12-29",
+    "year": 2016,
+    "authors": [
+      "Fulvio Sartor",
+      "Sebastian Timme"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j055186",
+    "abstract": "This paper presents a numerical study of the transonic flow over a half wing–body configuration representative of a large civil aircraft. The Mach number is close to cruise conditions, whereas the high angle of attack causes strong separation on the suction side of the wing. Results indicate the presence of shock-wave oscillations inducing unsteady loads that can cause serious damage to the aircraft. Transonic shock buffet is found. Based on exploratory simulations using a baseline grid, the region relevant to the phenomenon is identified and mesh adaptation is applied to significantly refine the grid locally. Time-accurate Reynolds-averaged Navier–Stokes and delayed detached–eddy simulations are then performed on the adapted grid. Both types of simulation reproduce the unsteady flow physics, and much information can be extracted from the results when investigating frequency content, the location of unsteadiness, and its amplitude. Differences and similarities in the computational results are discussed in detail and are also analyzed phenomenally with respect to recent experimental data.",
+    "keywords": [
+      "transonic flow",
+      "shock oscillation",
+      "unsteady loads",
+      "leading-edge separation",
+      "high angle of attack",
+      "delayed detached eddy simulation",
+      "Reynolds-averaged Navier-Stokes",
+      "mesh adaptation",
+      "unsteady aerodynamics",
+      "civil aircraft"
+    ],
+    "topics_matched": [
+      "跨音速/激波",
+      "非定常流动"
     ]
   },
   {
@@ -81912,6 +82198,41 @@
     ]
   },
   {
+    "id": "W2736564079",
+    "title": "Experiments and Computations on the Lift of Accelerating Flat Plates at Incidence",
+    "date": "2017-07-19",
+    "year": 2017,
+    "authors": [
+      "P. R. R. J. Stevens",
+      "Holger Babinsky",
+      "Field H. Manar",
+      "Peter Mancini",
+      "Anya R. Jones",
+      "Toshiyuki Nakata",
+      "Nathan Phillips",
+      "Richard James Bomphrey",
+      "Arif Cem Gözükara",
+      "Kenneth O. Granlund",
+      "Michael Ol"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j055323",
+    "abstract": "This paper discusses the force history and flow topology of accelerating flat-plate wings. The work is a collaborative effort to study fundamental, unsteady low-Reynolds-number flows. The motion kinematics is designed to be relevant to the micro air vehicle flight regime. A combination of experimental and computational techniques is used to obtain data for comparison. There is a striking correlation of lift history data and flow topology from both experimental and computational data sets. It is found that the leading/trailing-edge vortex core separation during the initial part of a surge motion can be reasonably well approximated by , and the leading/trailing-edge vortex relative advection velocity is estimated to be . This leading/trailing-edge vortex relative advection velocity is a useful measure of how quickly the trailing-edge vortex moves away from the leading-edge vortex, which can influence lift for accelerating flat plates at high incidence angles.",
+    "keywords": [
+      "micro air vehicles",
+      "leading-edge vortex",
+      "trailing edge vortex",
+      "flow topology",
+      "surge motion",
+      "high incidence angle"
+    ],
+    "topics_matched": [
+      "压缩机稳定性",
+      "非定常流动"
+    ]
+  },
+  {
     "id": "W4246987190",
     "title": "Low-Order Modeling of Combustion Noise in an Aero-Engine: The Effect of Entropy Dispersion",
     "date": "2017-07-21",
@@ -82078,6 +82399,33 @@
       "large eddy simulation"
     ],
     "topics_matched": []
+  },
+  {
+    "id": "W2740437422",
+    "title": "Robust Airfoil Optimization and the Importance of Appropriately Representing Uncertainty",
+    "date": "2017-08-01",
+    "year": 2017,
+    "authors": [
+      "Laurence W. Cook",
+      "Jerome P. Jarrett"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j055459",
+    "abstract": "The importance of designing airfoils to be robust with respect to uncertainties in operating conditions is well recognized. However, often, the probability distribution of such uncertainties does not exist or is unknown, and a designer looking to perform a robust optimization is tasked with deciding how to represent these uncertainties within the optimization framework. This paper asks the following: “How important is the choice of how to represent input uncertainties mathematically in robust airfoil optimization?” It specifically compares probabilistically based aleatory uncertainties and interval-based epistemic uncertainties. This is first investigated by considering optimizations on several algebraic test problems, which illustrate the mechanisms by which the representation of uncertainty becomes significant in a robust optimization. This insight is then used to predict and subsequently demonstrate that, for two airfoil design problems, the advantage of doing a robust optimization over a deterministic optimization is similar, regardless of how the input uncertainties are represented mathematically. The benefit of this is potentially eliminating the time required to establish an accurate representation of the uncertainties from the preliminary stage of design, where time is a valuable resource.",
+    "keywords": [
+      "uncertainty representation",
+      "aleatoric uncertainty",
+      "epistemic uncertainty",
+      "interval uncertainty",
+      "probabilistic uncertainty",
+      "uncertainty quantification",
+      "airfoil shape optimization",
+      "design under uncertainty"
+    ],
+    "topics_matched": [
+      "叶片气动设计"
+    ]
   },
   {
     "id": "W2740041716",
@@ -86009,6 +86357,31 @@
     ]
   },
   {
+    "id": "W2804889857",
+    "title": "Ballistic Wave from Projectiles and Vehicles of Simple Geometry",
+    "date": "2018-05-16",
+    "year": 2018,
+    "authors": [
+      "Jean Varnier",
+      "Marie-Claire Le Pape",
+      "Frédéric Sourgen"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j056239",
+    "abstract": "The ballistic wave is a shock wave generated by a solid body moving at supersonic speed in the atmosphere. It sounds like the crack of a whip for small projectiles and like a detonation (sonic boom) for large-sized objects. Their common signature is a N-shaped pressure profile, the formalism of which is well known but presents a practical difficulty, namely, the calculation of the shape factor, which characterizes the aerodynamic behavior of the object flying at supersonic speed. In the present Paper, we present that calculation for simple geometric shapes defined by their algebraic equations, by using both numerical and analytical approaches. The results do not seem realistic in some cases of round-tipped shapes, which leads us to adopt, in general, a simplified form for the shape factor, different from what is sometimes used in the literature. On the other hand, such an approach suggests to us to take into account separately the ogival length and the overall length of the body. To compare classic and improved models, examples of ballistic-wave calculation are given for some bullets and small-caliber shells of which the shape is roughly defined. Finally, it appears interesting to test these models on a larger scale by simulating the sonic boom of the Apollo Command Module during its atmospheric reentry and the sonic boom of the F-104 Starfighter in horizontal flight. The results obtained seem to justify the improvements proposed for the theoretical model of ballistic wave and sonic boom arising from flying objects of simple geometry.",
+    "keywords": [
+      "sonic boom",
+      "supersonic flow",
+      "shape factor",
+      "supersonic projectiles",
+      "shock formation"
+    ],
+    "topics_matched": [
+      "跨音速/激波"
+    ]
+  },
+  {
     "id": "W2746682871",
     "title": "Correlation Between Pressure Recovery of Highly Loaded Annular Diffusers and Integral Stage Design Parameters1",
     "date": "2018-05-17",
@@ -86114,6 +86487,32 @@
     ],
     "topics_matched": [
       "叶片气动设计"
+    ]
+  },
+  {
+    "id": "W2015987076",
+    "title": "Optimal Calibration of Directional Velocity Probes",
+    "date": "2018-06-04",
+    "year": 2018,
+    "authors": [
+      "Samantha Shaw-Ward",
+      "Stephen McParlin",
+      "Paul Nathan",
+      "David M. Birch"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j056762",
+    "abstract": "The calibration of directional velocity probes can require significant facility time and resources, especially if carried out in situ. The techniques of the design of experiments are therefore applied in order to formally optimize the selection of calibration points. A model is proposed for a generalized directional velocity probe, and this model is used to generate an approximate, polynomial response surface model that is shown to agree well with measurements from both multisensor hot-wire probes and multihole pressure probes, in a variety of geometries. The process of D optimality is then applied based on this response surface model, and a typical probe is calibrated accordingly. The probe is then used to scan the wake of a vortex generator in order to test the efficacy of the reduced calibrations. D-optimal calibration points are shown to offer a significant improvement in data fidelity over conventional rectangular grids, and minimal additional uncertainty is incurred after a 25-fold reduction in the number of calibration points.",
+    "keywords": [
+      "D-optimal design",
+      "response surface model",
+      "hot-wire anemometry",
+      "uncertainty reduction",
+      "flow velocity measurement"
+    ],
+    "topics_matched": [
+      "非定常流动"
     ]
   },
   {
@@ -87667,6 +88066,33 @@
     ]
   },
   {
+    "id": "W2885602271",
+    "title": "Effect of Thickness-to-Chord Ratio on Flow Structure of a Low Swept Delta Wing",
+    "date": "2018-08-09",
+    "year": 2018,
+    "authors": [
+      "Burak Gülsaçan",
+      "Gizem Şencan",
+      "Mehmet Metin Yavuz"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j057083",
+    "abstract": "The effect of thickness-to-chord ratio on flow structure of a delta wing with sweep angle of 35 deg is characterized in a low-speed wind tunnel using laser-illuminated smoke visualization, particle image velocimetry, and surface pressure measurements. Four different ratios varying from 4.75 to 19% are tested at angles of attack, 4, 6, 8, and 10 deg, for Reynolds numbers and . The results indicate that the effect of thickness-to-chord ratio on flow structure is quite substantial, such that, as the wing thickness increases, the flow structure transforms from leading edge vortex to three-dimensional separated flow regime. The wing with lowest ratio of 4.75% has pronounced surface separation at significantly higher angle of attack compared with the wing with highest ratio, which indicates that lowest ratio wing might be more resistive to the stall condition. However, considering the low angles of attack where all wings experience leading edge vortex structure, the strength of the vortex structure increases as the ratio increases, which might suggest a better vortex-induced lift performance with high ratio wing at low angles of attack.",
+    "keywords": [
+      "delta wing",
+      "thickness-to-chord ratio",
+      "leading-edge vortex",
+      "flow separation",
+      "stall",
+      "vortex-induced lift",
+      "angle of attack",
+      "wing thickness",
+      "flow structure"
+    ],
+    "topics_matched": []
+  },
+  {
     "id": "W4238389792",
     "title": "The Inner Workings of Axial Casing Grooves in a One and a Half Stage Axial Compressor With a Large Rotor Tip Gap: Changes in Stall Margin and Efficiency",
     "date": "2018-08-10",
@@ -88565,6 +88991,32 @@
     ]
   },
   {
+    "id": "W2891451895",
+    "title": "Effect of Clocking on Compressor Noise Generation",
+    "date": "2018-09-21",
+    "year": 2018,
+    "authors": [
+      "Kypros F. Milidonis",
+      "Bernhard Semlitsch",
+      "Tom P. Hynes"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j057256",
+    "abstract": "The effect of stator clocking on the acoustic noise-generation characteristics in an axial high-pressure compressor is analyzed. A realistic geometry with 1.5 stages is assessed using high-fidelity and low-order numerical methods for different clocking positions at approach operating conditions. The compressor efficiency and the acoustic noise emission are found to vary insignificantly between the simulated clocking configurations. Nonetheless, the pressure distribution is altered significantly, right upstream of the inlet guide vanes. Although the cut-on modes exhibit at least 10-dB-higher amplitudes, the cutoff modes contribute decisively to the wave pattern in the near field. An optimal acoustic liner design can expand on the differently evolving interference pattern of acoustic waves at discrete frequencies. The low-order model is found to predict the directionality of the acoustic waves, and the cut-on criteria for the individual modes is in excellent agreement with the high-fidelity simulations. However, the phase cannot be estimated due to the simplicity of the low-order formulation.",
+    "keywords": [
+      "compressor noise",
+      "inlet guide vanes",
+      "cut-on modes",
+      "cutoff modes",
+      "pressure distribution",
+      "high-fidelity simulation"
+    ],
+    "topics_matched": [
+      "非定常流动"
+    ]
+  },
+  {
     "id": "W4238784925",
     "title": "Nonsmooth Thermoelastic Simulations of Blade–Casing Contact Interactions",
     "date": "2018-09-26",
@@ -88625,6 +89077,35 @@
       "Compatibility (geochemistry)"
     ],
     "topics_matched": []
+  },
+  {
+    "id": "W2895732227",
+    "title": "Optimization Using Multiple Dominance Criteria for Aerospace Design Under Uncertainty",
+    "date": "2018-10-01",
+    "year": 2018,
+    "authors": [
+      "Laurence W. Cook",
+      "Jerome P. Jarrett"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j056951",
+    "abstract": "In optimization under uncertainty for aerospace design, statistical moments of the quantity of interest are often treated as separate objectives and are traded off in a multi-objective optimization formulation. However, in many design problems, the tradeoff between statistical moments can be large, and the Pareto front representing this tradeoff can include designs with undesirable behavior, such as being robust but being guaranteed to give a worse performance than another design. When a simulation of a system is computationally expensive, obtaining the full Pareto front is unfeasible, and so spending optimization time obtaining such undesirable designs wastes time that could be spent obtaining more desirable alternatives. As a remedy, an optimization formulation is proposed that can use multiple dominance criteria to avoid generating potentially inferior designs. Various orders of stochastic dominance are considered as criteria to use alongside statistical moment-based Pareto dominance, and it is illustrated how this gives rise to improved designs using a limited computational budget in an acoustic horn design problem and a transonic airfoil design problem.",
+    "keywords": [
+      "optimization under uncertainty",
+      "aerospace design",
+      "stochastic dominance",
+      "Pareto front",
+      "statistical moments",
+      "multi-objective optimization",
+      "robust design",
+      "transonic airfoil design",
+      "computational budget"
+    ],
+    "topics_matched": [
+      "跨音速/激波",
+      "叶片气动设计"
+    ]
   },
   {
     "id": "W4254850955",
@@ -88800,6 +89281,36 @@
     ]
   },
   {
+    "id": "W2897521375",
+    "title": "Analysis and Comparison of Transonic Buffet Phenomenon over Several Three-Dimensional Wings",
+    "date": "2018-10-08",
+    "year": 2018,
+    "authors": [
+      "Edorado Paladini",
+      "Julien Dandois",
+      "Denis Sipp",
+      "Jean-Christophe Robinet"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j056473",
+    "abstract": "The transonic buffet is a complex aerodynamic instability that appears on wings and airfoils at a high subsonic Mach number and/or angle of attack. It consists of a shock oscillation that induces pressure and notably lift fluctuations, thus limiting the flight envelope of civil aircraft. The aim of the present Paper is to improve the understanding of the flow physics of the three-dimensional transonic buffet over swept wings through the analysis and comparison of four different experimental databases. In particular, the objective is to identify characteristic values of the phenomenon such as Strouhal numbers, convection velocities, buffet onset, etc. It is shown that some dimensionless numbers are kept constant among the different databases and consequently can be considered as characteristics, whereas others change. The key factors in the understanding of the three-dimensional transonic buffet phenomenon lie in explaining common features but also the variability of transonic buffet characteristics in different configurations. In particular, it is shown that three-dimensional buffet is characterized by a Strouhal number in the range 0.2–0.3 and a spanwise convection velocity of , where denotes the freestream velocity. These characteristic ranges of frequencies are larger than those of the two-dimensional buffet phenomenon, which suggests different physical mechanisms.",
+    "keywords": [
+      "transonic buffet",
+      "swept wing",
+      "shock oscillation",
+      "fluctuating lift",
+      "Strouhal number",
+      "buffet onset",
+      "aerodynamic instability",
+      "flight envelope"
+    ],
+    "topics_matched": [
+      "压缩机稳定性",
+      "跨音速/激波"
+    ]
+  },
+  {
     "id": "W2892916049",
     "title": "An Investigation of Centrifugal Compressor Stability Enhancement Using a Novel Vaned Diffuser Recirculation Technique",
     "date": "2018-10-10",
@@ -88841,6 +89352,37 @@
       "机匣处理",
       "压缩机稳定性",
       "离心压气机"
+    ]
+  },
+  {
+    "id": "W2896825377",
+    "title": "High-Fidelity Aerostructural Gradient Computation Techniques with Application to a Realistic Wing Sizing",
+    "date": "2018-10-10",
+    "year": 2018,
+    "authors": [
+      "Timothée Achard",
+      "Christophe Blondeau",
+      "Roger Ohayon"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j056736",
+    "abstract": "Aerostructural optimization is a keystone process to concurrently improve aerodynamic performance and reduce the structural mass of an aircraft. However, gradient-based multidisciplinary design optimization is efficient only if the computation of gradients is fast and accurate. To this end, two high-fidelity aerostructural gradient computation techniques are proposed for strongly coupled aeroelastic systems. In the specific context of this work, the focus is on design variables affecting structural stiffness only. Scalar objective functions like aerodynamic performance criteria are considered as well as a field of structural grid forces. The most intrusive technique includes well-established direct and adjoint formulations that require substantial implementation effort. In contrast, an alternative uncoupled nonintrusive approach is proposed that is easier to implement and yet capable of providing accurate gradient approximations. The accuracy of these methods is first demonstrated on the ONERA M6 wing test case. Their efficiency and applicability are then illustrated via a mass minimization problem applied to the Common Research Model. Both methods lead to very similar optimal designs, and the detailed analysis of results promotes the nonintrusive approach as a promising gradient computation alternative.",
+    "keywords": [
+      "aerostructural optimization",
+      "gradient computation",
+      "multidisciplinary design optimization",
+      "aeroelasticity",
+      "adjoint method",
+      "wing sizing",
+      "structural mass minimization",
+      "ONERA M6 wing",
+      "Common Research Model",
+      "structural stiffness"
+    ],
+    "topics_matched": [
+      "叶片气动设计",
+      "气弹/振动"
     ]
   },
   {
@@ -90902,6 +91444,41 @@
       "structural model validation"
     ],
     "topics_matched": []
+  },
+  {
+    "id": "W2911922476",
+    "title": "Near-Wake of an Inclined 6:1 Spheroid at Reynolds Number 4000",
+    "date": "2019-02-08",
+    "year": 2019,
+    "authors": [
+      "Håkon Strandenes",
+      "Fengjian Jiang",
+      "Bjørnar Pettersen",
+      "Helge I. Andersson"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j057615",
+    "abstract": "The flow around a 6:1 prolate spheroid at 45 deg inclination angle and Reynolds number 4000 (based on the minor axis) is described. Despite the fact that the inflow is uniform and steady, the resulting wake is highly asymmetric and unsteady. Two main vortical structures develop from the shear layers of the spheroid, with one being significantly stronger than the other. This asymmetry results in a nonzero side force. The forces acting on the spheroid change dramatically from earlier works at Reynolds number 3000. The pressure inside the vortex cores also change with this moderate increase in Reynolds number. This indicates that the flow is highly transitional. It is also documented that, close to the body, on the side of the weaker vortex, there is a region of negative axial velocity. In this backflow region, fluid enters from behind the spheroid and travels forward against the inflow and then exits the backflow region through one of the main vortical structures. This backflow has not been described before. A distinct Kelvin–Helmholtz shear-layer instability close to this region is also observed and described.",
+    "keywords": [
+      "near wake",
+      "prolate spheroid",
+      "wake asymmetry",
+      "unsteady wake",
+      "shear layer",
+      "vortex structures",
+      "lateral force",
+      "pressure distribution",
+      "vortex core",
+      "backflow region",
+      "Kelvin-Helmholtz instability",
+      "transitional flow",
+      "high Reynolds number flow"
+    ],
+    "topics_matched": [
+      "压缩机稳定性",
+      "非定常流动"
+    ]
   },
   {
     "id": "W2782002790",
@@ -93990,6 +94567,39 @@
       "cavity flow",
       "flow control",
       "data-driven modeling"
+    ],
+    "topics_matched": [
+      "非定常流动"
+    ]
+  },
+  {
+    "id": "W2981195363",
+    "title": "Aerodynamics of Heaving and Pitching Foils in Tandem from Linear Potential Theory",
+    "date": "2019-10-15",
+    "year": 2019,
+    "authors": [
+      "Javier Alaminos-Quesada",
+      "R. Fernández-Feria"
+    ],
+    "venue": "AIAA Journal",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.j058437",
+    "abstract": "General expressions are derived in this paper for the aerodynamic force and moment on an arbitrary set of pitching and heaving foils from the vortical impulse theory in the limit of linearized potential, two-dimensional flow. Of special interest for studying the propulsion of some aquatic and aerial animals and small unmanned vehicles is the case of two oscillating foils in an aligned tandem configuration, for which analytical explicit expressions for the lift, thrust, and moment are obtained. In the limit of large separation distance, the expressions of a single oscillating foil for the forewing are recovered, but the hindwing is always affected by the unsteady wake of the forewing in the present inviscid model. Relatively simple expressions are obtained in the cases of two heaving foils and of two pitching foils, for which the optimal conditions generating a maximum thrust force and a maximum propulsion efficiency are mapped in terms of the nondimensional separation distance, reduced frequency, and phase shift, and discussed physically in relation to the optimal results for a single oscillating foil. The present theoretical results are compared with available experimental and numerical data, with good agreement for small amplitude of the oscillations and sufficiently high Reynolds numbers.",
+    "keywords": [
+      "oscillating foils",
+      "pitching foil",
+      "linear potential theory",
+      "unsteady aerodynamics",
+      "thrust",
+      "lift force",
+      "moments",
+      "propulsive efficiency",
+      "unsteady wake",
+      "phase shift",
+      "reduced frequency",
+      "separation distance",
+      "bio-inspired propulsion",
+      "flapping wings"
     ],
     "topics_matched": [
       "非定常流动"
