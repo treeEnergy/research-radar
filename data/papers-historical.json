@@ -16157,6 +16157,30 @@
     ]
   },
   {
+    "id": "W1966036355",
+    "title": "Assessment of Three-Dimensional Inviscid Codes and Loss Calculations for Turbine Aerodynamic Computations",
+    "date": "1985-04-01",
+    "year": 1985,
+    "authors": [
+      "Louis A. Povinelli"
+    ],
+    "venue": "Journal of Engineering for Gas Turbines and Power",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.3239706",
+    "abstract": "An assessment of several three-dimensional inviscid turbine aerodynamic computer codes and loss models used at the NASA Lewis Research Center is presented. Five flow situations are examined, for which both experimental data and computational results are available. The five flows form a basis for the evalution of the computational procedures. It was concluded that stator flows may be calculated with a high degree of accuracy, whereas rotor flow fields are less accurately determined. Exploitation of contouring, leaning, bowing, and sweeping will require a three-dimensional viscous analysis technique.",
+    "keywords": [
+      "turbine aerodynamics",
+      "loss modeling",
+      "rotor flow",
+      "code assessment",
+      "flow separation",
+      "contouring"
+    ],
+    "topics_matched": [
+      "叶片气动设计"
+    ]
+  },
+  {
     "id": "W1987941719",
     "title": "Reynolds number and fan/inlet coupling effects on subsonic transportinlet distortion",
     "date": "1985-05-01",
@@ -46304,6 +46328,34 @@
     ]
   },
   {
+    "id": "W2084433205",
+    "title": "Nonparametric Modeling of Random Uncertainties for Dynamic Response of Mistuned Bladed Disks",
+    "date": "2004-07-01",
+    "year": 2004,
+    "authors": [
+      "Evangéline Capiez‐Lernout",
+      "Christian Soize"
+    ],
+    "venue": "Journal of Engineering for Gas Turbines and Power",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.1760527",
+    "abstract": "The random character of blade mistuning is a motivation to construct probability models of random uncertainties. Recently, a new approach known as a nonparametric model of random uncertainties, based on the entropy optimization principle, was introduced for modeling random uncertainties in linear and nonlinear elastodynamics. This paper presents an extension of this nonparametric model for vibration analysis of structures with cyclic geometry. In particular this probability model allows the blade eigenfrequencies uncertainties and the blade-modal-shape uncertainties to be modeled.",
+    "keywords": [
+      "nonparametric modeling",
+      "random uncertainty",
+      "entropy optimization",
+      "mistuned bladed disks",
+      "blade mistuning",
+      "dynamic response",
+      "vibration analysis",
+      "gas turbine blades"
+    ],
+    "topics_matched": [
+      "叶片气动设计",
+      "气弹/振动"
+    ]
+  },
+  {
     "id": "W2076016505",
     "title": "Set of Boundary Conditions for Aerodynamic Design",
     "date": "2004-08-01",
@@ -46836,6 +46888,32 @@
     "topics_matched": [
       "跨音速/激波"
     ]
+  },
+  {
+    "id": "W1982453059",
+    "title": "Performance Enhancement of Microturbine Engines Topped With Wave Rotors",
+    "date": "2004-12-13",
+    "year": 2004,
+    "authors": [
+      "Pezhman Akbari",
+      "Mohamed Razi Nalim",
+      "Norbert Müller"
+    ],
+    "venue": "Journal of Engineering for Gas Turbines and Power",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.1924484",
+    "abstract": "Significant performance enhancement of microturbines is predicted by implementing various wave-rotor-topping cycles. Five different advantageous cases are considered for implementation of a four-port wave rotor into two given baseline engines. In these thermodynamic analyses, the compressor and turbine pressure ratios and the turbine inlet temperatures are varied, according to the anticipated design objectives of the cases. Advantages and disadvantages are discussed. Comparison between the theoretic performance of wave-rotor-topped and baseline engines shows a performance enhancement up to 34%. General design maps are generated for the small gas turbines, showing the design space and optima for baseline and topped engines. Also, the impact of ambient temperature on the performance of both baseline and topped engines is investigated. It is shown that the wave-rotor-topped engines are less prone to performance degradation under hot-weather conditions than the baseline engines.",
+    "keywords": [
+      "wave rotor",
+      "small gas turbines",
+      "performance improvement",
+      "compressor pressure ratio",
+      "turbine pressure ratio",
+      "turbine inlet temperature",
+      "design maps",
+      "ambient temperature effects"
+    ],
+    "topics_matched": []
   },
   {
     "id": "W4229574704",
@@ -48651,6 +48729,39 @@
     ],
     "topics_matched": [
       "非定常流动"
+    ]
+  },
+  {
+    "id": "W2072957571",
+    "title": "Flow Analysis Inside a Pelton Turbine Bucket",
+    "date": "2006-01-09",
+    "year": 2006,
+    "authors": [
+      "Béatrice Zoppé",
+      "Christian Pellone",
+      "Thierry Maître",
+      "P. Leroy"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.2184350",
+    "abstract": "The aim of this work is to provide a detailed experimental and numerical analysis of the flow in a fixed bucket of a Pelton turbine. The head, jet incidence, and flow rate have been varied to cover a wide range of the turbine functioning points. The experimental analysis provides measurements of pressure and torque as well as flow visualization. The numerical analysis is performed with the FLUENT code using the two-phase flow volume of fluid method. The results present a good consistency with experimental data. In particular, the pressure distribution is very well predicted for the whole range of the studied parameters. A detailed analysis of torque and thrust allows evaluating the losses due to the edge and the cutout of the bucket. These results give insight into the benefit we can expect of steady flow calculations through the optimization process of the design of Pelton turbines.",
+    "keywords": [
+      "Pelton turbine",
+      "turbine buckets",
+      "jet flow",
+      "pressure distribution",
+      "torque",
+      "thrust",
+      "flow visualization",
+      "volume of fluid method",
+      "two-phase flow",
+      "head",
+      "flow rate",
+      "turbine design optimization"
+    ],
+    "topics_matched": [
+      "叶片气动设计"
     ]
   },
   {
@@ -56540,6 +56651,34 @@
     "topics_matched": [
       "进气畸变",
       "非定常流动"
+    ]
+  },
+  {
+    "id": "W2129603135",
+    "title": "A Reduced-Order Model of Detuned Cyclic Dynamical Systems With Geometric Modifications Using a Basis of Cyclic Modes",
+    "date": "2010-08-10",
+    "year": 2010,
+    "authors": [
+      "Moustapha Mbaye",
+      "Christian Soize",
+      "Jean-Philippe Ousty"
+    ],
+    "venue": "Journal of Engineering for Gas Turbines and Power",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4000805",
+    "abstract": "A new reduction method for vibration analysis of intentionally mistuned bladed disks is presented. The method is built for solving the dynamic problem of cyclic structures with geometric modifications. It is based on the use of the cyclic modes of the different sectors, which can be obtained from a usual cyclic symmetry modal analysis. Hence the projection basis is constituted; as well as, on the whole bladed disk, each sector matrix is reduced by its own modes. The method is validated numerically on a real bladed disk model, by comparing free and forced responses of a full model finite element analysis to those of a reduced-order model using the new reduction method.",
+    "keywords": [
+      "model reduction",
+      "mistuned bladed disks",
+      "cyclic symmetry",
+      "geometric modification",
+      "vibration analysis",
+      "forced response",
+      "free response",
+      "gas turbine blades"
+    ],
+    "topics_matched": [
+      "气弹/振动"
     ]
   },
   {
@@ -73052,6 +73191,34 @@
     ]
   },
   {
+    "id": "W1933231598",
+    "title": "Transition Prediction for Scramjets Using γ-Reθt Model Coupled to Two Turbulence Models",
+    "date": "2015-08-07",
+    "year": 2015,
+    "authors": [
+      "Sarah Frauholz",
+      "Birgit Reinartz",
+      "Siegfried Müller",
+      "Marek Behr"
+    ],
+    "venue": "Journal of Propulsion and Power",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.b35630",
+    "abstract": "Because of viscous interaction in hypersonic flows, the state of the boundary layer significantly influences possible shock-wave boundary-layer interaction as well as surface heat loads. Hence, for engineering applications, the efficient numerical prediction of the laminar-to-turbulent transition is a challenging and important task. Within the framework of the Reynolds-averaged Navier–Stokes equations, Langtry–Menter proposed the transition model using two transport equations for the intermittency and combined with the shear stress transport turbulence model. The transition model contains two empirical correlations for the onset and length of transition. Langtry–Menter designed and validated the correlations for the subsonic and transonic flow regimes. For applications in the hypersonic flow regime, the development of a new set of correlations proved necessary. Within this paper, we propose a next step and couple the transition model with the Speziale–Sarkar–Gatski/Launder–Reece–Rodi Reynolds stress turbulence model, which we found to be well suited for scramjet intake simulations. First, we illustrate the necessary modifications of the Reynolds stress model and the hypersonic in-house correlations using a hypersonic flat plate test case. Next, the transition model is successfully validated for its use coupled to both turbulence models using a hypersonic double ramp test case. Regardless of the turbulence model, the transition model is able to correctly predict the transition process compared to experimental data. In addition, we apply the transition model combined with both turbulence models to three different fully three-dimensional scramjet intake configurations that are experimentally investigated in wind tunnel facilities. The agreement with the available experimental data is also shown.",
+    "keywords": [
+      "laminar-turbulent transition",
+      "scramjet inlet",
+      "shear stress transport turbulence model",
+      "Reynolds stress model",
+      "hypersonic flow",
+      "transition correlation",
+      "shock-boundary layer interaction"
+    ],
+    "topics_matched": [
+      "跨音速/激波"
+    ]
+  },
+  {
     "id": "W2158670907",
     "title": "An Investigation of Nonlinear Flow Oscillations in a High-Pressure Centrifugal Pump",
     "date": "2015-08-10",
@@ -74240,6 +74407,35 @@
     ]
   },
   {
+    "id": "W2151008055",
+    "title": "Experimental–Numerical Parametric Investigation of a Rocket Nozzle Secondary Injection Thrust Vectoring",
+    "date": "2015-10-14",
+    "year": 2015,
+    "authors": [
+      "Vladeta Zmijanović",
+      "Luc Léger",
+      "Eric Depussay",
+      "Mohamed Sellam",
+      "A. Chpoun"
+    ],
+    "venue": "Journal of Propulsion and Power",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.b35721",
+    "abstract": "Secondary transverse injection into the divergent section of an axisymmetric convergent–divergent propulsive nozzle is investigated for the fluidic thrust vectoring effects. Coupled experimental and numerical cold-flow investigation on the number of cases and aspects was conducted in the framework of a French microsatellite launcher program. Five experimental test nozzles were designed, built, and equipped with diagnostic tools. All experimental test models were supported by full three-dimensional numerical simulations and further investigated using the additional nozzle models, cases, and analysis parameters. Pertinent side force and pitch vector angle of 5–9 deg were achieved within the 5–8% range of the secondary to primary mass-flow-rate ratio. Investigation aspects, categorized as the nozzle vectoring system geometrical characteristics, primary and secondary flow conditions, and gas intrinsic properties were found to dominantly affect the thrust vectoring capabilities. Some further improvements are suggested and achieved in the optimization of selected parameters.",
+    "keywords": [
+      "fluidic thrust vectoring",
+      "secondary injection",
+      "convergent-divergent nozzle",
+      "lateral force",
+      "cold flow testing",
+      "mass flow ratio",
+      "parametric study"
+    ],
+    "topics_matched": [
+      "叶片气动设计"
+    ]
+  },
+  {
     "id": "W1903840020",
     "title": "Desensitization of Axial Compressor Performance and Stability to Tip Clearance Size",
     "date": "2015-10-23",
@@ -74480,6 +74676,34 @@
     ],
     "topics_matched": [
       "压缩机稳定性"
+    ]
+  },
+  {
+    "id": "W2110151058",
+    "title": "Design and Experimental Validation of a Supersonic Concentric Micro Gas Turbine",
+    "date": "2015-11-17",
+    "year": 2015,
+    "authors": [
+      "Gabriel Vézina",
+      "Hugo Fortier-Topping",
+      "François Bolduc‐Teasdale",
+      "David Rancourt",
+      "Mathieu Picard",
+      "Jean‐Sébastien Plante",
+      "Martin Brouillette",
+      "Luc G. Fréchette"
+    ],
+    "venue": "Journal of Turbomachinery",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4031863",
+    "abstract": "This paper presents the design and experimental results of a new micro gas turbine architecture exploiting counterflow within a single supersonic rotor. This new architecture, called the supersonic rim-rotor gas turbine (SRGT), uses a single rotating assembly incorporating a central hub, a supersonic turbine rotor, a supersonic compressor rotor, and a rim-rotor. This SRGT architecture can potentially increase engine power density while significantly reducing manufacturing costs. The paper presents the preliminary design of a 5 kW SRGT prototype having an external diameter of 72.5 mm and rotational speed of 125,000 rpm. The proposed aerodynamic design comprises a single stage supersonic axial compressor, with a normal shock in the stator, and a supersonic impulse turbine. A pressure ratio of 2.75 with a mass flow rate of 130 g/s is predicted using a 1D aerodynamic model in steady state. The proposed combustion chamber uses an annular reverse-flow configuration, using hydrogen as fuel. The analytical design of the combustion chamber is based on a 0D model with three zones (primary, secondary, and dilution), and computational fluid dynamics (CFD) simulations are used to validate the analytical model. The proposed structural design incorporates a unidirectional carbon-fiber-reinforced polymer rim-rotor, and titanium alloy is used for the other rotating components. An analytical structural model and numerical validation predict structural integrity of the engine at steady-state operation up to 1000 K for the turbine blades. Experimentation has resulted in the overall engine performance evaluation. Experimentation also demonstrated a stable hydrogen flame in the combustion chamber and structural integrity of the engine for at least 30 s of steady-state operation at 1000 K.",
+    "keywords": [
+      "micro gas turbine",
+      "hydrogen combustion",
+      "high power density"
+    ],
+    "topics_matched": [
+      "跨音速/激波"
     ]
   },
   {
@@ -88684,6 +88908,34 @@
     ]
   },
   {
+    "id": "W2889289218",
+    "title": "Aerodynamic and Aeroacoustic Performance of a Propeller Propulsion System with Swirl-Recovery Vanes",
+    "date": "2018-09-03",
+    "year": 2018,
+    "authors": [
+      "Tomas Sinnige",
+      "Tom C. A. Stokkermans",
+      "Daniele Ragni",
+      "G. Eitelberg",
+      "Leo L. M. Veldhuis"
+    ],
+    "venue": "Journal of Propulsion and Power",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.2514/1.b36877",
+    "abstract": "Swirl-recovery vanes (SRVs) enhance propulsive efficiency by converting the rotational kinetic energy in a propeller slipstream into additional thrust. This paper discusses the aerodynamic and aeroacoustic impact of the installation of a set of SRVs downstream of a single-rotating propeller. Experiments were carried out in a large low-speed wind tunnel, whereas simulations were performed by solving the Reynolds-averaged Navier–Stokes equations. Favorable comparisons between the experimental and numerical slipstream data validated the simulations, which predicted a maximum propulsive-efficiency increase of 0.7% with the current design of the SRVs. This can be improved further by optimizing the pitch distribution of the SRVs. The upstream effect of the SRVs on the time-averaged propeller performance was negligible. Yet, small but systematic unsteady propeller loads were measured with a peak-to-peak amplitude of at most 2% of the time-averaged loading, occurring at a frequency corresponding to the five SRV passages during one revolution. The downstream interaction was one order of magnitude stronger, with unsteady loading on the SRVs with a peak-to-peak amplitude of about 20% of the time-averaged load. The interaction mechanisms caused an increase of the tonal noise levels of 3–7 dB, with the noise penalty decreasing with increasing propeller thrust setting.",
+    "keywords": [
+      "propeller propulsion",
+      "propulsive efficiency",
+      "propeller wake",
+      "tonal noise",
+      "aeroacoustics",
+      "RANS simulation"
+    ],
+    "topics_matched": [
+      "非定常流动"
+    ]
+  },
+  {
     "id": "W4242694048",
     "title": "A Parametric Study of the Effects of Inlet Distortion on Fan Aerodynamic Stability",
     "date": "2018-09-07",
@@ -89851,6 +90103,37 @@
       "combustor acoustics"
     ],
     "topics_matched": []
+  },
+  {
+    "id": "W2799566410",
+    "title": "Design Methodology for Supersonic Radial Vanes Operating in Nonideal Flow Conditions",
+    "date": "2018-11-14",
+    "year": 2018,
+    "authors": [
+      "Nitish Anand",
+      "Salvatore Vitale",
+      "Matteo Pini",
+      "Gustavo J. Otero-Rodriguez",
+      "René Pecnik"
+    ],
+    "venue": "Journal of Engineering for Gas Turbines and Power",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1115/1.4040182",
+    "abstract": "The stator vanes of high-temperature organic Rankine cycle (ORC) radial-inflow turbines (RIT) operate under severe expansion ratios and the associated fluid-dynamic losses account for nearly two-thirds of the total losses generated within the blading passages. The efficiency of the machine can strongly benefit from specialized high-fidelity design methods able to provide shapes attenuating shock wave formation, consequently reducing entropy generation across the shock-wave and mitigating shock-wave boundary layer interaction. Shape optimization is certainly a viable option to deal with supersonic ORC stator design, but it is computationally expensive. In this work, a robust method to approach the problem at reduced computational cost is documented. The method consists of a procedure encompassing the method of characteristics (MoC), extended to nonideal fluid flow, for profiling the diverging part of the nozzle. The subsonic section and semibladed suction side are retrieved using a simple conformal geometrical transformation. The method is applied to design a supersonic ORC stator working with Toluene vapor, for which two blade shapes were already available. The comparison of fluid-dynamic performance clearly indicates that the MoC-Based method is able to provide the best results with the lowest computational effort, and is therefore suitable to be used in a systematic manner for drawing general design guidelines.",
+    "keywords": [
+      "radial inflow turbine",
+      "organic Rankine cycle",
+      "method of characteristics",
+      "shock formation",
+      "shock-boundary layer interaction",
+      "entropy production",
+      "conformal mapping",
+      "toluene vapor"
+    ],
+    "topics_matched": [
+      "跨音速/激波",
+      "叶片气动设计"
+    ]
   },
   {
     "id": "W2900502160",
